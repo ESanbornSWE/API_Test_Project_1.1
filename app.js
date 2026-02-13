@@ -3,11 +3,13 @@ import Movie from './Models/Movie.js';
 import Review from './Models/Review.js';
 import User from './Models/User.js';
 import express from 'express';
-import movies from './routes/movies.js'
+import movies from './routes/movies.js';
+import users from './routes/users.js';
+import reviews from './routes/reviews.js'
 
 app.use("/movies", movies);
-//If endpoint has the path string, use the imported router file
-//app.get("/thing") would use thing.js (assuming I made that file)
+app.use("/users", users);
+app.use("/reviews", reviews);
 
 const app = express();
 
